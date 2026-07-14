@@ -3,7 +3,11 @@
 An AI-powered Weather Assistant built with **Python**, **Google Gemini**, and the **OpenWeatherMap API**. The application fetches real-time weather information for any city and uses Gemini AI to generate personalized weather advice, clothing recommendations, outdoor activity suggestions, and travel tips.
 
 ---
+## 📸 Demo
 
+<img width="1067" height="313" alt="Screenshot 2026-07-14 153737" src="https://github.com/user-attachments/assets/8d799033-3274-4ca4-8f5e-8d0162695f3c" />
+
+---
 ## 🚀 Features
 
 - 🌍 Search weather by city name
